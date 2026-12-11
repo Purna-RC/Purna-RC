@@ -1,230 +1,207 @@
 
-<!-- ====================================================== -->
-<!-- PURNA BAHADUR RANA | PROFESSIONAL GITHUB PROFILE       -->
-<!-- GitHub: Purna-RC                                      -->
-<!-- ====================================================== -->
+<!-- ==================================================== -->
+<!-- PURNA BAHADUR RANA | GITHUB PROFILE README           -->
+<!-- GitHub: Purna-RC                                    -->
+<!-- ==================================================== -->
 
 <div align="center">
 
-<!-- HEADER BANNER -->
+<!-- HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=210&section=header&text=Purna%20Bahadur%20Rana&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Electronics%20Engineering%20%7C%20Software%20Development&descSize=15&descAlignY=60&animation=fadeIn" />
+<img width="100%" alt="Purna Bahadur Rana - Electronics Engineering and Software Development"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,50:164E9C,100:0891B2&height=200&section=header&text=Purna%20Bahadur%20Rana&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Electronics%20Engineering%20%7C%20Software%20Development&descSize=14&descAlignY=59&animation=fadeIn" />
 
-<h1>Hi, I'm Purna Bahadur Rana 👋</h1>
+# Purna Bahadur Rana
 
-<h3>Electronics Engineering Student | Full- Stack  Developer</h3>
+### Electronics Engineering Student | Full Stack Developer 
 
-<p>
-  <em>Building technology, exploring innovation, and turning ideas into reality.</em>
-</p>
+**Technology · Engineering · Software Development**
 
 <p>
   <a href="https://github.com/Purna-RC">
-    <img src="https://img.shields.io/badge/GitHub-Purna--RC-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Purna--RC-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:purnarc39@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/purna-bahadur-rana-a4a18731a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Purna-RC&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Purna-RC&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile views"/>
+</p>
 
 </div>
 
 ---
-
-<!-- ABOUT ME -->
 
 ## 👨‍💻 About Me
 
-I'm **Purna Bahadur Rana**, an Electronics Engineering student at the National College of Engineering (NCE), affiliated with Tribhuvan University.
+Hello! I'm **Purna Bahadur Rana**, an Electronics Engineering student at **National College of Engineering (NCE)**, affiliated with **Tribhuvan University (TU), Nepal**.
 
-I am passionate about technology, programming, and building practical solutions through software and engineering.
+I am interested in developing practical technology solutions through programming, software development, and electronics engineering.
 
-My interests include frontend development, artificial intelligence, machine learning, and the integration of electronics with modern software technologies.
+I enjoy learning new technologies, exploring innovative ideas, and improving my technical and problem-solving skills through academic and personal projects.
 
-- 🎓 **Education:** Bachelor of Electronics Engineering (5th Semester)
+- 🎓 **Education:** Bachelor of Electronics Engineering
 - 🏫 **Institution:** National College of Engineering (NCE)
-- 🌐 **University:** Tribhuvan University
-- 💻 **Role:** Front-End Developer
+- 🌐 **Affiliation:** Tribhuvan University
+- 💻 **Current Role:** Full Stack Developer
 - 📍 **Location:** Kathmandu, Nepal
-- 🌱 **Currently Exploring:** React, Python, Django and AI/ML
-- 🤖 **Technical Interests:** NLP, Embedded Systems and Software Development
+- 🌱 **Currently Learning:** React, Python and Django
+- 🤖 **Areas of Interest:** AI/ML, NLP 
 
 ---
 
-<!-- TECHNOLOGY STACK -->
+## 🛠️ Technology Stack
 
-## 🛠️ Technical Skills & Technologies
+### Web Development
 
-### Programming & Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light" alt="HTML CSS JavaScript React"/>
+</p>
 
-<div align="center">
+### Programming and Frameworks
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,python,django&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django&theme=light" alt="Python Django"/>
+</p>
 
-</div>
+### Tools and Development Environment
 
-### Tools & Development Environment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light" alt="Git GitHub VS Code Linux"/>
+</p>
 
-<div align="center">
+### Technical Interests
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-
-</div>
-
-### Areas of Interest
-
-| Domain | Technologies / Focus |
-|:--|:--|
-| Front-End Development | HTML, CSS, JavaScript, React |
-| Programming | Python, JavaScript |
-| Web Frameworks | React, Django |
-| Artificial Intelligence | Machine Learning, NLP, SBERT |
+| Domain | Interests |
+|:---|:---|
+| Front-End Development | Responsive websites and user interfaces |
+| Programming | JavaScript and Python |
+| Web Frameworks | React and Django |
+| Artificial Intelligence | Machine Learning and NLP |
 | Electronics | Embedded Systems |
-| Development Tools | Git, GitHub, VS Code |
+| Software Development | Problem-solving and application development |
 
 ---
 
-<!-- PROJECTS -->
-
-## 🚀 Featured Projects
-
-Here are some of my development and academic projects.
-
-<table>
-<tr>
-<td width="50%">
+## 🚀 Projects & Development Work
 
 ### 🌐 Portfolio-Test
 
-A personal portfolio website project focused on frontend development and web design.
+Personal portfolio website project focused on frontend development and web design.
 
-**Tech Stack:** HTML, CSS
+- Technologies: HTML, CSS
+- Focus: Web layout and interface design
 
-<a href="https://github.com/Purna-RC/Portfolio-Test">View Repository →</a>
-
-</td>
-<td width="50%">
+[View Repository →](https://github.com/Purna-RC/Portfolio-Test)
 
 ### ⚛️ Project-React-
 
-A React and Vite-based development project for exploring modern frontend technologies.
+React-based development project for exploring modern frontend development.
 
-**Tech Stack:** React, JavaScript, Vite
+- Technologies: React, JavaScript, Vite
+- Focus: Component-based frontend development
 
-<a href="https://github.com/Purna-RC/Project-React-">View Repository →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
+[View Repository →](https://github.com/Purna-RC/Project-React-)
 
 ### 🛒 Grocery-Buds
 
-An interactive grocery-list application for managing shopping items with a simple user interface.
+A grocery-list application project with an interactive user interface.
 
-**Tech Stack:** HTML, CSS, JavaScript
+- Technologies: HTML, CSS, JavaScript
+- Focus: Frontend interaction and application logic
 
-<a href="https://github.com/Purna-RC/Grocery-Buds">View Repository →</a>
-
-</td>
-<td width="50%">
+[View Repository →](https://github.com/Purna-RC/Grocery-Buds)
 
 ### 🤖 SBERT-Resume
 
-An academic project exploring AI-based resume screening and authenticity validation using semantic similarity and machine learning.
+An academic project focused on AI-based resume screening and authenticity validation.
 
-**Tech Stack:** Python, SBERT, NLP, Scikit-learn
+- Semantic similarity using Sentence-BERT
+- Resume and job-description comparison
+- Machine-learning-based classification
+- Planned risk assessment and screening dashboard
 
-<a href="https://github.com/Purna-RC/SBERT-Resume">View Repository →</a>
+**Proposed technologies:** Python, SBERT, NLP and Scikit-learn.
 
-</td>
-</tr>
-</table>
-
----
-
-<!-- CURRENT FOCUS -->
-
-## 🎯 Current Focus
-
-- 🌱 Improving modern frontend development skills.
-- 💻 Developing practical web applications.
-- 🧠 Exploring Artificial Intelligence and Machine Learning.
-- 🤖 Working on NLP-based resume screening research.
-- ⚡ Connecting electronics engineering with software solutions.
-- 🚀 Strengthening problem-solving and software development skills.
+[View Repository →](https://github.com/Purna-RC/SBERT-Resume)
 
 ---
 
-<!-- GITHUB STATISTICS -->
+## 🎯 Current Learning & Goals
 
-## 📊 GitHub Statistics
+- [ ] Improve React and modern frontend development.
+- [ ] Strengthen Python programming skills.
+- [ ] Explore Django application development.
+- [ ] Develop practical AI/ML and NLP applications.
+- [ ] Improve knowledge of embedded systems.
+- [ ] Build and document meaningful engineering projects.
+- [ ] Contribute to collaborative software projects.
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Purna-RC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<a href="https://github.com/Purna-RC?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-2563EB?style=for-the-badge&logo=github" alt="Explore repositories"/>
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purna-RC&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Purna-RC&theme=tokyonight&hide_border=true&background=0D1117" />
+<a href="https://github.com/Purna-RC?tab=stars">
+  <img src="https://img.shields.io/badge/View-My%20Stars-CA8A04?style=for-the-badge&logo=github" alt="View stars"/>
+</a>
 
 </div>
 
----
+**Explore my GitHub profile for:**
+- Projects and source code
+- Programming experiments
+- Academic development work
+- Open-source learning
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Purna-RC&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
+*GitHub's native contribution graph and activity section are available on my profile.*
 
 ---
-
-<!-- CONNECT -->
 
 ## 🤝 Connect With Me
 
-I'm always interested in connecting with developers, engineers, technology enthusiasts, and professional communities to share knowledge and explore new opportunities.
+I'm open to connecting with developers, engineering students, technology enthusiasts and professional communities to exchange ideas, learn and collaborate.
 
 <div align="center">
 
-<a href="https://github.com/Purna-RC">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="mailto:purnarc39@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-purnarc39%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Purna"/>
 </a>
 
 <a href="https://www.linkedin.com/in/purna-bahadur-rana-a4a18731a">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Purna%20Bahadur%20Rana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/Purna-RC">
+  <img src="https://img.shields.io/badge/GitHub-Purna--RC-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.facebook.com/purna.rc.33">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-### 💡 Learn. Build. Innovate.
+### Learn. Build. Innovate.
 
 **Exploring technology. Developing skills. Creating impact.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=120&section=footer" />
+<img width="100%" alt="Thank you for visiting"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E9C,100:101B35&height=110&section=footer" />
 
 </div>
 

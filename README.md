@@ -19,13 +19,13 @@ src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,50:164E9C,
 
 <p>
   <a href="https://github.com/Purna-RC">
-    <img src="https://img.shields.io/badge/GitHub-Purna--RC-181717?style=flat-square&logo=github" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/181717" width="24" height="24" alt="GitHub"/>
   </a>
   <a href="mailto:purnarc39@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://cdn.simpleicons.org/gmail/D14836" width="24" height="24" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/purna-bahadur-rana-a4a18731a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24" height="24" alt="LinkedIn"/>
   </a>
 </p>
 
@@ -175,19 +175,19 @@ I'm open to connecting with developers, engineering students, technology enthusi
 <div align="center">
 
 <a href="mailto:purnarc39@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-purnarc39%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Purna"/>
+  <img src="https://cdn.simpleicons.org/gmail/D14836" width="32" height="32" alt="Email"/>
 </a>
 
 <a href="https://www.linkedin.com/in/purna-bahadur-rana-a4a18731a">
-  <img src="https://img.shields.io/badge/LinkedIn-Purna%20Bahadur%20Rana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/Purna-RC">
-  <img src="https://img.shields.io/badge/GitHub-Purna--RC-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/github/181717" width="32" height="32" alt="GitHub"/>
 </a>
 
 <a href="https://www.facebook.com/purna.rc.33">
-  <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  <img src="https://cdn.simpleicons.org/facebook/1877F2" width="32" height="32" alt="Facebook"/>
 </a>
 
 </div>

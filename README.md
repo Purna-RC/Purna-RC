@@ -12,7 +12,7 @@
 
 <h1>Hi, I'm Purna Bahadur Rana 👋</h1>
 
-<h3>Electronics Engineering Student | Front-End Developer</h3>
+<h3>Electronics Engineering Student | Full- Stack  Developer</h3>
 
 <p>
   <em>Building technology, exploring innovation, and turning ideas into reality.</em>
